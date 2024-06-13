@@ -13,3 +13,13 @@ RA allows antennas to use different radio frequency bands. These different bands
 * **Ku-Band:** Ku-band is unlocked at tech level 8, and is defined as a 20 MHz wide channel centered at 14.3 GHz. It gets slightly better focusing from dishes, and consequently better effective range. The higher frequency allows for better bitrates. Ku-band can achieve a maximum bitrate of 20 Mb/s. Ku-band is used by modern communications satellites and the TDRSS system. Currently, the only ground station that supports Ku-band is located at White Sands.
 
 * **Ka-Band:** Ka-band is unlocked at tech level 9, and is defined as a 20 MHz wide channel centered at 32 GHz. As the highest frequency radio band available, it focuses very well (in some cases too well, Ka-band dishes will have a very narrow beamwidth, requiring much more precise aiming). Due to the very high frequencies, Ka-band can achieve very high bitrates. Ka-band can achieve a maximum bitrate of 20 Mb/s. Ka-Band is typically used for modern communications satellites due to its high bitrate.
+
+**Skopos RF Bands. These bands are only for Skopos contracts, and cannot be used for telemetry or control. For more information on the Skopos Beta, see https://discord.com/channels/319857228905447436/982749809482027129**
+
+* **L-Band (wideband):** L-band is unlocked at tech level 3, and defined as a 192 MHz wide channel centered at 1.6 GHz. L-band is used for low-bandwidth satellite communications, terrestrial and satellite navigation, amateur radio, mobile phones, and numerous other low-bandwidth telecommunications needs.
+
+* **C-Band (wideband):** C-band is unlocked at tech level 3, and defined as a 1.54 GHz wide channel centered at 4.77 GHz. C-band is used heavily for terrestrial and satellite communications.
+
+* **Ku-Band (wideband):** Ku-band is unlocked at tech level 6, and defined as a 3.07 GHz wide channel centered at 12.6 GHz. Ku-band is reserved almost exclusively for satellite communications, because the higher frequency allows for smaller antenna dishes.
+
+* **Ka-Band (wideband):** Ka-band is unlocked at tech level x, and defined as a x GHz wide channel centered at x GHz. Ka-band is reserved almost exclusively for satellite communications, because the higher frequency allows for smaller antenna dishes.
