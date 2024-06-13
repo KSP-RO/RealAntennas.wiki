@@ -10,4 +10,6 @@ RA allows antennas to use different radio frequency bands. These different bands
 
 * **X-Band:** X-band is unlocked at tech level 7, and is defined as 8.45 GHz. The next step up after S-band, it gets slightly better focusing from dishes, and consequently better effective range. The higher frequency allows for better bitrates. X-band can achieve a maximum bitrate of 1.36 Mb/s. It is used on most modern deep space probes.
 
+* **Ku-Band:** Ku-band is unlocked at tech level 8, and is defined as 14.3 GHz. It gets slightly better focusing from dishes, and consequently better effective range. The higher frequency allows for better bitrates. Ku-band can achieve a maximum bitrate of 20 Mb/s. Ku-band is used by modern communications satellites and the TDRSS system. Currently, the only ground station that supports Ku-band is located at White Sands.
+
 * **Ka-Band:** Ka-band is unlocked at tech level 9, and is defined as 32 GHz. As the highest frequency radio band available, it focuses very well (in some cases too well, Ka-band dishes will have a very narrow beamwidth, requiring much more precise aiming). Due to the very high frequencies, Ka-band can achieve very high bitrates. Ka-band can achieve a maximum bitrate of 20 Mb/s. Ka-Band is typically used for modern communications satellites due to its high bitrate.
