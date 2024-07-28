@@ -6,7 +6,7 @@
 
 ### Information
 * [Antenna Planner](Antenna-Planning-Guide)
-* [Radio Bands Comparison](RF-Bands-Overview)
+* [Radio Bands Comparison (Realism Overhaul)](RF-Bands-Overview)
 * [Tech Upgrades](Tech-Upgrades)
 
 ### Development
