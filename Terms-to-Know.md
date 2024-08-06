@@ -1,7 +1,7 @@
 
 ### Gain (in dBi)
 
-This describes the efficiency of converting input power into radio waves going in a particular direction. This ranges from about 1.5-3.0 dBi for omnidirectionals. For dishes: operating in higher-frequency bands (S, X, K) and having a larger diameter both improve gain while decreasing beamwidth (angle).
+This describes the efficiency of converting input power into radio waves going in a particular direction. This ranges from about 1.5-3.0 dBi for omnidirectionals, while anything greater than 5 dbi is considered a directional antenna. For dishes: operating in higher-frequency bands (S, X, K) and having a larger diameter both improve gain while decreasing beamwidth (angle).
 
 ### Transmitter power
 
