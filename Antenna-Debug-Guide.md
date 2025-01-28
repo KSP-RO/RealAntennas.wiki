@@ -32,7 +32,7 @@ This shows the amount of noise present in the connection. Noise values are measu
 ![Noise](https://github.com/user-attachments/assets/de722daa-dd18-49f1-bc35-3819958a3179)
 
 ### 1. Atmosphere
-This is the amount of noise added when the radio signal passes through an atmosphere. As mentioned in Transmitter and Receiver - 6, the lower a tracking station antenna elevation, the more atmospheric noise it experiences, with significant noise added below 10 degrees elevation. In our example, the DSNTrackingStation antenna elevation was 51.8 degrees, much higher than 10 degrees, so the amount of atmosphere noise is very low at only 3K.
+This is the amount of noise added when the radio signal passes through an atmosphere. As mentioned in [Antenna AoA and Antenna Elevation](Antenna AoA and Antenna Elevation), the lower a tracking station antenna elevation, the more atmospheric noise it experiences, with significant noise added below 10 degrees elevation. In our example, the DSNTrackingStation antenna elevation was 51.8 degrees, much higher than 10 degrees, so the amount of atmosphere noise is very low at only 3K.
 ### 2. Body
 This is the amount of noise added by celestial bodies, including earth. Neither the Earth nor the Moon are significant sources of radio noise, so the body noise is also very low, at only 6K. However, the sun and gas giants can be significant sources of noise, so if they are within the beamwidth of your antenna, they may greatly increase noise.
 ### 3. Receiver
