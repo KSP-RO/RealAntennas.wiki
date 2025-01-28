@@ -43,7 +43,8 @@ This is the sum of all noise sources. In this example, the total noise is very l
 This is N0, or the noise density. This is a measure of how much noise power will be added to the signal per bandwidth used, at -183.90 dBm/Hz. More information can be found [here](https://en.wikipedia.org/wiki/Noise_spectral_density).
 
 ## Losses
-This is the losses in the signal between the transmitter and receiver
+This is the losses in the signal between the transmitter and receiver.
+
 ![Losses](https://github.com/user-attachments/assets/c3209e88-af93-4570-84a7-1e0445185338)
 
 ### 1. Path Loss
@@ -53,6 +54,9 @@ This is losses due to inaccurate antenna pointing. As mentioned in Transmitter a
 
 ## Link Budget
 This is where all the information from the previous windows comes together to show the overall quality of the connection.
+
+![LinkBudget](https://github.com/user-attachments/assets/b504d159-c87c-4631-81aa-761258a09371)
+
 ### 1. RxPower
 This is the calculation for the amount of power received at the receiving antenna. This is simple math, with the transmitter gain (30.3 dBi), transmitter power (30.0 dBm), and receiver gain (63.6 dBi) added together and subtracted from the losses (211.8 dB) to give a received power of -87.8 dBm.
 ### 2. Min Link Channel Noise Power
