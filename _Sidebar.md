@@ -7,6 +7,7 @@
 ### Information
 * [Antenna Planner](Antenna-Planning-Guide)
 * [Antenna Debugger](Antenna-Debug-Guide)
+* [Antenna Debugger Examples](Antenna-Debug-Example)
 * [Radio Bands Comparison](RF-Bands-Overview)
 * [Radio Bands Comparison (Realism Overhaul)](RF-Bands-Overview-(Realism-Overhaul))
 * [Tech Upgrades](Tech-Upgrades)
