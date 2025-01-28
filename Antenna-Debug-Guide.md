@@ -44,6 +44,8 @@ This is N0, or the noise density. This is a measure of how much noise power will
 
 ## Losses
 This is the losses in the signal between the transmitter and receiver
+![Losses](https://github.com/user-attachments/assets/c3209e88-af93-4570-84a7-1e0445185338)
+
 ### 1. Path Loss
 This is losses due to distance travelled (this will depend on the chosen radio band). In this case, traveling from the Moon to the Earth (404.97 Million meters), losses of 211.6 dB occour.
 ### 2. Pointing Loss
