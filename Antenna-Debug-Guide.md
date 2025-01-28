@@ -32,7 +32,7 @@ This shows the amount of noise present in the connection. Noise values are measu
 ![Noise](https://github.com/user-attachments/assets/de722daa-dd18-49f1-bc35-3819958a3179)
 
 ### 1. Atmosphere
-This is the amount of noise added when the radio signal passes through an atmosphere. As mentioned in [Antenna AoA and Antenna Elevation](Antenna AoA and Antenna Elevation), the lower a tracking station antenna elevation, the more atmospheric noise it experiences, with significant noise added below 10 degrees elevation. In our example, the DSNTrackingStation antenna elevation was 51.8 degrees, much higher than 10 degrees, so the amount of atmosphere noise is very low at only 3K.
+This is the amount of noise added when the radio signal passes through an atmosphere. As mentioned in [Antenna AoA and Antenna Elevation](#6-antenna-aoa-and-antenna-elevation), the lower a tracking station antenna elevation, the more atmospheric noise it experiences, with significant noise added below 10 degrees elevation. In our example, the DSNTrackingStation antenna elevation was 51.8 degrees, much higher than 10 degrees, so the amount of atmosphere noise is very low at only 3K.
 ### 2. Body
 This is the amount of noise added by celestial bodies, including earth. Neither the Earth nor the Moon are significant sources of radio noise, so the body noise is also very low, at only 6K. However, the sun and gas giants can be significant sources of noise, so if they are within the beamwidth of your antenna, they may greatly increase noise.
 ### 3. Receiver
@@ -50,7 +50,7 @@ This is the losses in the signal between the transmitter and receiver.
 ### 1. Path Loss
 This is losses due to distance travelled (this will depend on the chosen radio band). In this case, traveling from the Moon to the Earth (404.97 Million meters), losses of 211.6 dB occour.
 ### 2. Pointing Loss
-This is losses due to inaccurate antenna pointing. As mentioned in Transmitter and Receiver - 6, the Apollo High Gain Antenna is only pointed 0.6 degrees away from the DSNTrackingStation and so suffers very minor losses (Tx losses of 0.1 dB), while the DSNTrackingStation always has perfect pointing and suffers no losses (Rx losses of 0.0 dB), so the total pointing loss is only 0.1 dB.
+This is losses due to inaccurate antenna pointing. As mentioned in [Antenna AoA and Antenna Elevation](#6-antenna-aoa-and-antenna-elevation), the Apollo High Gain Antenna is only pointed 0.6 degrees away from the DSNTrackingStation and so suffers very minor losses (Tx losses of 0.1 dB), while the DSNTrackingStation always has perfect pointing and suffers no losses (Rx losses of 0.0 dB), so the total pointing loss is only 0.1 dB.
 
 ## Link Budget
 This is where all the information from the previous windows comes together to show the overall quality of the connection.
