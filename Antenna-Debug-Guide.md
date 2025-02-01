@@ -1,5 +1,8 @@
 # Antenna Debugger Introduction
 Although most people will never need to use the antenna debugger, it is still a useful tool to understand why a connection does or doesn't work, and how you can change that.
+
+Once you're feeling confident in your ability to read the Debug menu, try answering some of the [example questions](https://github.com/KSP-RO/RealAntennas/wiki/Antenna-Debug-Example)!
+
 # Reading the Antenna Debugger
 For this example, we will use the Apollo HGA in lunar orbit to demonstrate how to interpret the Antenna Debug window
 ## Choosing a connection
