@@ -17,4 +17,4 @@ This is your active power consumption, which is the power when actively transmit
 
 ### Planning Result
 
-Gives bandwidth in the selected conditions. This is how many bytes of data can be downlinked to a ground station at ideal alignment, and is the same concept as your Internet bandwidth. For Earth, you get to select a planning altitude (in Mm); the Moon is at about 400 Mm. For other planets, you just see a max and min, referring to bandwidth at closest Earth-body approach, and bandwidth at their most distant. This is going to vary most substantially for Mars and Venus.
+Gives bandwidth in the selected conditions. This is how many bits/second of data can be downlinked to a ground station at ideal alignment, and is the same concept as your Internet bandwidth. For Earth, you get to select a planning altitude (in Mm); the Moon is at about 400 Mm. For other planets, you just see a max and min, referring to bandwidth at closest Earth-body approach, and bandwidth at their most distant. This is going to vary most substantially for Mars and Venus.
