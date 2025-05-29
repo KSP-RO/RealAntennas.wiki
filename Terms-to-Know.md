@@ -9,7 +9,7 @@ This depends wholly on the selected "Transmit Power (dBm)" slider, and represent
 
 ### Power (Idle)
 
-This is your idling power consumption: the antenna always draws this much power for electronics and the receiver, etc.
+This is your idling power consumption: the antenna always draws this much power for electronics and the receiver, etc. Changes with tech level.
 
 ### Power (Active)
 
