@@ -8,7 +8,7 @@ This is a guide generated to help new users of Real Antennas (RA) get on their f
 
 * **Keep an eye on the gain.** Higher is better, and means more efficient conversion of electricity into radio waves going towards the target. A gain greater than 5 dBi is considered a directional antenna by the game and needs to be targeted.
 
-* The transmit power slider (and resulting Transmitter Power figure in Watts) is how much power you're pumping into radio waves. **More power can improve signal strength**, but costs more electricity.
+* The transmit power slider (and resulting Transmitter Power figure in Watts) is how much power you're pumping into radio waves when actively transmitting. **More power can improve signal strength**, but costs more electricity. This does not change your idle power, which can only be changed through tech levels.
 
 * **The tech level slider should be left at maximum available**; this reduces inefficiency (measured as power consumption minus transmitter power). Unfortunately, right now you need to _**go to the R&D center, right-click on RA tech level upgrades, and purchase them from there**_, despite the fact that it doesn't seem to deduct any money.
 
