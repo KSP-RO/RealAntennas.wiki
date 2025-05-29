@@ -1,8 +1,8 @@
 ### [Wiki Home](Home)
 
 ### Getting Started
-* [Basic Advice](Quickstart-Guide)
-* [Antennas 101](Terms-to-Know)
+* [Quickstart Guide](Quickstart-Guide)
+* [Antenna Terms to Know](Terms-to-Know)
 
 ### Information
 * [Antenna Planner](Antenna-Planning-Guide)
