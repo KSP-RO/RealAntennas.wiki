@@ -6,7 +6,7 @@ My probe is in orbit of Venus. The antenna planner said I should have a connecti
 
 <details> 
   <summary>What's wrong here? (click for answer) </summary>
-   Answer: Antenna elevation is only 2.3 degrees! This results in a fairly high atmosphere noise of 49K. This, in turn, raises N0, which means our Eb/N0 is less than one and we are unable to establish a connection. Wait for the probe and/or earth to move so the ground station doesn't have to look so close to the horizon, and a connection is established at around 22 degrees of elevation.
+   Answer: Antenna elevation is only 2.3 degrees! This results in a fairly high atmosphere noise of 49K. This, in turn, raises N0, which means our Eb/N0 is less than zero and we are unable to establish a connection. Wait for the probe and/or earth to move so the ground station doesn't have to look so close to the horizon, and a connection is established at around 22 degrees of elevation.
 </details>
 
 ## Example 2
