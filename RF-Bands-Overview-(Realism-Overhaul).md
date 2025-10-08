@@ -4,7 +4,7 @@ RA allows antennas to use different radio frequency bands. These different bands
 
 * **UHF:** UHF is a starting tech, and defined as a 31.5 kHz wide channel centered at 430 MHz. This band is similar to VHF, but has better ground stations allowing for slightly longer range. The higher frequency means larger amounts of data can be transmitted. UHF at tech level one can be expected to get ~50 bits/s, and at max tech level 25 kb/s. It was used as the main method of communication for most early spacecraft, and is still used to this day as backup communications on many spacecraft.
 
-**RF Bands beyond this frequency are only received by the 3 DSN stations (and NEN stations at higher tech levels). Communications may be intermittent in low orbit**
+**RF Bands beyond this frequency are only received by the 3 DSN stations (and NEN stations at higher tech levels). Communications may be intermittent in low orbit.**
 
 * **S-Band:** S-band is unlocked at tech level 3, and defined as a 330 kHz wide channel centered at 2.25 GHz. This will be your main radio band for deep space probes, as it will focus well with dishes, and uses the very powerful antennas of the DSN rather than the smaller antennas of the local ground stations. The high frequency allows for moderate bitrates. S-band at max tech level will achieve 330 kb/s. It is was used as the main communications of most spacecraft from the 60s until the late 70s, and is still used as backup communications on some spacecraft.
 
