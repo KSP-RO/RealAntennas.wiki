@@ -16,8 +16,8 @@ RA allows antennas to use different radio frequency bands. These different bands
 
 **Skopos RF Bands. These bands are only for [Skopos](https://github.com/mockingbirdnest/Skopos/wiki) contracts, and cannot be used for telemetry or control.**
 
-* **L-Band (wideband):** L-band is unlocked at tech level 3, and defined as a 128 MHz wide channel centered at 1.6 GHz. L-band is used for low-bandwidth satellite communications, terrestrial and satellite navigation, amateur radio, mobile phones, and numerous other low-bandwidth telecommunications needs.
+* **L-Band (wideband):** L-band is unlocked at tech level 3, and defined as a 128 MHz wide channel centered at 1.5975 GHz. L-band is used for low-bandwidth satellite communications, terrestrial and satellite navigation, amateur radio, mobile phones, and numerous other low-bandwidth telecommunications needs.
 
-* **C-Band (wideband):** C-band is unlocked at tech level 3, and defined as a 1.024 GHz wide channel centered at 4.77 GHz. C-band is used heavily for terrestrial and satellite communications.
+* **C-Band (wideband):** C-band is unlocked at tech level 3, and defined as a 1.024 GHz wide channel centered at 4.768 GHz. C-band is used heavily for terrestrial and satellite communications.
 
-* **Ku-Band (wideband):** Ku-band is unlocked at tech level 6, and defined as a 1.024 GHz wide channel centered at 12 GHz. Ku-band is reserved almost exclusively for satellite communications, because the higher frequency allows for smaller antenna dishes.
+* **Ku-Band (wideband):** Ku-band is unlocked at tech level 6, and defined as a 1.024 GHz wide channel centered at 11.95 GHz. Ku-band is reserved almost exclusively for satellite communications, because the higher frequency allows for smaller antenna dishes.
