@@ -13,7 +13,7 @@ This is your idling power consumption: the antenna always draws this much power 
 
 ### Power (Active)
 
-This is your active power consumption, which is the power when actively transmitting data. This linearly scales with transmitter power, and goes down as tech level improves. Active power consumption minus transmitter power tells you how much electricity is being wasted by inefficiencies in antenna design.
+This is your maximum active power consumption, which is the power when actively transmitting data. This linearly scales with transmitter power, and goes down as tech level improves. Active power consumption minus transmitter power tells you how much electricity is being wasted by inefficiencies in antenna design. Having a data rate lower than this tech's maximum will decrease power consumption while transmitting.
 
 ### Planning Result
 
