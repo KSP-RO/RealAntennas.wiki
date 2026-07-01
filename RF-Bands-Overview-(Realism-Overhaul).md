@@ -14,7 +14,7 @@ RA allows antennas to use different radio frequency bands. These different bands
 
 * **Ka-Band:** Ka-band is unlocked at tech level 9, and is defined as a 20 MHz wide channel centered at 32 GHz. As the highest frequency radio band available, it focuses very well (in some cases too well, Ka-band dishes will have a very narrow beamwidth, requiring much more precise aiming). Due to the very high frequencies, Ka-band can achieve very high bitrates. Ka-band can achieve a maximum bitrate of 20 Mb/s. Ka-Band is typically used for modern communications satellites due to its high bitrate.
 
-**Skopos RF Bands. These bands are only for [Skopos](https://github.com/mockingbirdnest/Skopos/wiki) contracts, and cannot be used for telemetry or control.**
+**Skopos RF Bands. These bands are only for [Skopos](https://github.com/mockingbirdnest/Skopos/wiki) contracts, and cannot be used for telemetry or control. (although they may be used for satellite relays)**
 
 * **L-Band (wideband):** L-band is unlocked at tech level 3, and defined as a 128 MHz wide channel centered at 1.5975 GHz. L-band is used for low-bandwidth satellite communications, terrestrial and satellite navigation, amateur radio, mobile phones, and numerous other low-bandwidth telecommunications needs.
 
